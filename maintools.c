@@ -50,6 +50,8 @@ void tools14_BMI_Calculator(void);
 //BMI求值计算器
 void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
+void tools17_Solving_Linear_Function_Formula(void);
+//求解線性函數公式
 */
 
 typedef struct studentmark_three
@@ -3530,6 +3532,84 @@ void tools15_Calculations_Related_To_Line_Sebments(void)
 			printf("Invalid selection\n");
 			break;
 		}
+	}
+	return;
+}
+
+void tools17_Solving_Linear_Function_Formula(void)
+{
+	FILE* fp48;
+	float x1,y1,x2,y2;
+	float formula1,formula2,formula3;
+	float x,y;
+	float k;
+	char file[200];
+	
+	printf("Solving linear function formula\n");
+	printf("new file:");
+	scanf("%s",file);
+	char fule[200];
+	sprintf(fule,"%s.txt",file);
+	printf("\n");
+	printf("Point 1 (x,y):");
+	scanf("%f%f",&x1,&y1);
+	printf("Point 2 (x,y):");
+	scanf("%f%f",&x2,&y2);
+	printf("\n");
+	
+	/* 改动1：斜率是 (y2-y1)/(x2-x1) */
+	formula1=y2-y1;
+	formula2=x2-x1;
+	
+	/* 改动2：垂直线要单独处理，否则除以0 */
+	if(formula2==0)
+	{
+		printf("Not a function: x=%g\n",x1);
+		return;
+	}
+	
+	k=formula1/formula2;
+	
+	/* 改动3：截距 b = y1 - k*x1 */
+	formula3=y1-k*x1;
+	
+	/* 改动4：%d 改成 %g，因为 k、formula3 是 float */
+	if(formula3>0)
+	{
+		printf("Answer(Linear function):f(x)=%.2fx+%.2f\n",k,formula3);
+		
+		fp48=fopen(fule,"w");
+		if(fp48==NULL) return;
+		fprintf(fp48,"file:%s\n",file);
+		fprintf(fp48,"solving linear function formula\n");
+		fprintf(fp48,"point 1 (%.2f,%.2f)   point 2 (%.2f,%.2f)\n",x1,y1,x2,y2);
+		fprintf(fp48,"Answer(Linear function):f(x)=%.2fx+%.2f\n",k,formula3);
+		fclose(fp48);
+	}
+	else if(formula3<0)
+	{
+		printf("Answer(Linear function):f(x)=%.2fx%.2f\n",k,formula3);
+		
+		fp48=fopen(fule,"w");
+		if(fp48==NULL) return;
+		fprintf(fp48,"file:%s\n",file);
+		fprintf(fp48,"solving linear function formula\n");
+		fprintf(fp48,"point 1 (%.2f,%.2f)   point 2 (%.2f,%.2f)\n",x1,y1,x2,y2);
+		fprintf(fp48,"Answer(Linear function):f(x)=%.2fx%.2f\n",k,formula3);
+		fclose(fp48);
+	}
+	else
+	{
+		/* formula3==0，也就是过原点，只剩 kx */
+		printf("Answer(Linear function):f(x)=%.2fx\n",k);
+		
+		fp48=fopen(fule,"w");
+		if(fp48==NULL) return;
+		fprintf(fp48,"file:%s\n",file);
+		fprintf(fp48,"solving linear function formula\n");
+		fprintf(fp48,"point 1 (%.2f,%.2f)   point 2 (%.2f,%.2f)\n",x1,y1,x2,y2);
+		fprintf(fp48,"Answer(Linear function):f(x)=%.2fx\n",k);
+		fclose(fp48);
 	}
 	return;
 }

@@ -24,7 +24,7 @@
 #include <string.h>
 #include <math.h>
 
-/*---------------------------------------MainTools v1.0多功能计算器开发模块集------------------------------------------------*/ 
+/*---------------------------------------MainTools多功能计算器开发模块集------------------------------------------------*/ 
 /*MainTools是主要为类似与HW系列的多功能计算器程序的编写提供迷你代码模块，持续更新中......*/
 
 void tools1_Basic_Calculator(void);
@@ -57,6 +57,17 @@ void tools14_BMI_Calculator(void);
 //BMI求值计算器
 void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
+/*
+void tools16_Outer_Circle_Inner_Square_Formula_And_Outer_Square_Inner_Circle(void);
+//外圓內方公式與外方內圓
+*/
+void tools17_Solving_Linear_Function_Formula(void);
+//求解線性函數公式
+/*
+void tools18_Sloving_Elliptic_Curve_Equations_And_Solving_Hyperbolic_Equations_And_Solving_Parabolic_Equations(void);
+//求解橢圓曲線方程與求解雙曲方程及求解拋物線方程
+*/
+
 #endif 
  
  
