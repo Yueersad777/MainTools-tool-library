@@ -52,6 +52,8 @@ void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
+void tools18_A_Collection_Of_Quotes_About_Love(void);
+//关于爱情的名言集 
 */
 
 typedef struct studentmark_three
@@ -3611,5 +3613,134 @@ void tools17_Solving_Linear_Function_Formula(void)
 		fprintf(fp48,"Answer(Linear function):f(x)=%.2fx\n",k);
 		fclose(fp48);
 	}
+	return;
+}
+
+void tools18_A_Collection_Of_Quotes_About_Love(void)
+{
+	char cho;
+	long long int choice17;
+	
+	printf("     ***   ");
+	Sleep(800);
+	printf("   ***     \n");
+	Sleep(800);
+	printf("    *****  ");
+	Sleep(800);
+	printf("  *****    \n");
+	Sleep(800);
+	printf("   ******* ");
+	Sleep(800);
+	printf(" *******   \n");
+	Sleep(800);
+	printf("  *********");
+	Sleep(800);
+	printf("*********  \n");
+	Sleep(800);
+	printf("  *********");
+	Sleep(800);
+	printf("*********  \n");
+	Sleep(800);
+	printf("   ********");
+	Sleep(800);
+	printf("********   \n");
+	Sleep(800);
+	printf("    *******");
+	Sleep(800);
+	printf("*******    \n");
+	Sleep(800);
+	printf("     ******");
+	Sleep(800);
+	printf("******     \n");
+	Sleep(800);
+	printf("      *****");
+	Sleep(800);
+	printf("*****      \n");
+	Sleep(800);
+	printf("       ********       \n");
+	Sleep(800);
+	printf("        ******        \n");
+	Sleep(800);
+	printf("         ****         \n");
+	printf("          **          \n");
+	printf("\n");
+	printf("Stand by");
+	Sleep(800);
+	printf("*");
+	Sleep(800);
+	printf("*");
+	Sleep(800);
+	printf("*\n");
+	Sleep(800);
+	printf("★ A collection of quotes about love  ★\n");
+	do
+	{
+		printf("Please enter the country where the famous quote you want to search is located(1.Chinese  2.English):");
+		scanf("%lld",&choice17);
+		/*
+		switch(choice17)
+		{
+			case 'Chinese':
+			case 'chinese':{
+				printf("-----------------------------------------------------------------------\n");
+				printf("Chinese\n");
+				printf("\n");
+				printf("1.山有木兮木有枝，心悦君兮君不知。--《越人歌》\n");
+				printf("2.衣带渐宽终不悔，为伊消得人憔悴. -- 柳永《蝶恋花·伫倚危楼风细细》\n");
+				printf("3.此情无计可消除，才下眉头，却上心头。-- 李清照《一剪梅·红藕香残玉簟秋》\n");
+				printf("4.秒速5厘米，那是樱花飘落的速度，那么怎样的速度，才能走完我与你之间的距离？-- 新海城《秒速五厘米》\n");
+				printf("5.比起晴空，我更需要阳菜。天气什么的，就这么疯狂下去也没关系，即使再也不天晴，也没关系。-- 新海诚《天气之子》\n");
+				printf("-----------------------------------------------------------------------\n");
+				break;
+			}
+			case 'English':
+			case 'english':{
+				printf("-----------------------------------------------------------------------\n");
+				printf("English\n");
+				printf("\n");
+				printf("1.The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
+				printf("2.Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
+				printf("3.There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
+				printf("4.5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
+				printf("5.More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
+				printf("-----------------------------------------------------------------------\n");
+				break;
+			}
+			default:{
+				printf("Invalid choice\n");
+				break;
+			}
+		}*/
+		if(choice17==1)
+		{
+			printf("-----------------------------------------------------------------------\n");
+			printf("Chinese\n");
+			printf("\n");
+			printf("1.山有木兮木有枝，心悦君兮君不知。--《越人歌》\n");
+			printf("2.衣带渐宽终不悔，为伊消得人憔悴. -- 柳永《蝶恋花·伫倚危楼风细细》\n");
+			printf("3.此情无计可消除，才下眉头，却上心头。-- 李清照《一剪梅·红藕香残玉簟秋》\n");
+			printf("4.秒速5厘米，那是樱花飘落的速度，那么怎样的速度，才能走完我与你之间的距离？-- 新海城《秒速五厘米》\n");
+			printf("5.比起晴空，我更需要阳菜。天气什么的，就这么疯狂下去也没关系，即使再也不天晴，也没关系。-- 新海诚《天气之子》\n");
+			printf("-----------------------------------------------------------------------\n");
+		}
+		else if(choice17==2)
+		{
+			printf("-----------------------------------------------------------------------\n");
+			printf("English\n");
+			printf("\n");
+			printf("1.The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
+			printf("2.Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
+			printf("3.There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
+			printf("4.5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
+			printf("5.More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
+			printf("-----------------------------------------------------------------------\n");	
+		}
+		else if(choice17==2006127)
+		{
+			printf("★ CYE,Merry christmas! ★ \n");
+		}
+		printf("Watch again?(Yes y and not n):");
+		scanf(" %c",&cho);
+	}while(cho=='y'||cho=='Y');
 	return;
 }

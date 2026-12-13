@@ -23,6 +23,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <math.h>
+#include <Windows.h> 
 
 /*---------------------------------------MainTools多功能计算器开发模块集------------------------------------------------*/ 
 /*MainTools是主要为类似与HW系列的多功能计算器程序的编写提供迷你代码模块，持续更新中......*/
@@ -63,10 +64,9 @@ void tools16_Outer_Circle_Inner_Square_Formula_And_Outer_Square_Inner_Circle(voi
 */
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
-/*
-void tools18_Sloving_Elliptic_Curve_Equations_And_Solving_Hyperbolic_Equations_And_Solving_Parabolic_Equations(void);
-//求解橢圓曲線方程與求解雙曲方程及求解拋物線方程
-*/
+void tools18_A_Collection_Of_Quotes_About_Love(void);
+//关于爱情的名言集 
+
 
 #endif 
  
