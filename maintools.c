@@ -50,6 +50,8 @@ void tools14_BMI_Calculator(void);
 //BMI求值计算器
 void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
+void tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void);
+//直线与圆和直线与直线的关系
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
 void tools18_A_Collection_Of_Quotes_About_Love(void);
@@ -3537,7 +3539,13 @@ void tools15_Calculations_Related_To_Line_Sebments(void)
 	}
 	return;
 }
-
+/*
+tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void)
+{
+	
+	return;
+}
+*/
 void tools17_Solving_Linear_Function_Formula(void)
 {
 	FILE* fp48;
@@ -3619,7 +3627,7 @@ void tools17_Solving_Linear_Function_Formula(void)
 void tools18_A_Collection_Of_Quotes_About_Love(void)
 {
 	char cho;
-	long long int choice17;
+	int choice17;
 	
 	printf("     ***   ");
 	Sleep(800);
@@ -3672,75 +3680,67 @@ void tools18_A_Collection_Of_Quotes_About_Love(void)
 	Sleep(800);
 	printf("*\n");
 	Sleep(800);
-	printf("★ A collection of quotes about love  ★\n");
+	printf("★ A collection of quotes about love  (>-<)  ★\n");
+	printf("Update date:2026-12-14\n");
+	printf("--------------------------------------------------------------------------------------------------------------------------------------------------------\n");
+	printf("1.The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
+	printf("2.Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
+	printf("3.There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
+	printf("4.5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
+	printf("5.More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
 	do
 	{
-		printf("Please enter the country where the famous quote you want to search is located(1.Chinese  2.English):");
-		scanf("%lld",&choice17);
-		/*
-		switch(choice17)
-		{
-			case 'Chinese':
-			case 'chinese':{
-				printf("-----------------------------------------------------------------------\n");
-				printf("Chinese\n");
-				printf("\n");
-				printf("1.山有木兮木有枝，心悦君兮君不知。--《越人歌》\n");
-				printf("2.衣带渐宽终不悔，为伊消得人憔悴. -- 柳永《蝶恋花·伫倚危楼风细细》\n");
-				printf("3.此情无计可消除，才下眉头，却上心头。-- 李清照《一剪梅·红藕香残玉簟秋》\n");
-				printf("4.秒速5厘米，那是樱花飘落的速度，那么怎样的速度，才能走完我与你之间的距离？-- 新海城《秒速五厘米》\n");
-				printf("5.比起晴空，我更需要阳菜。天气什么的，就这么疯狂下去也没关系，即使再也不天晴，也没关系。-- 新海诚《天气之子》\n");
-				printf("-----------------------------------------------------------------------\n");
-				break;
-			}
-			case 'English':
-			case 'english':{
-				printf("-----------------------------------------------------------------------\n");
-				printf("English\n");
-				printf("\n");
-				printf("1.The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
-				printf("2.Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
-				printf("3.There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
-				printf("4.5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
-				printf("5.More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
-				printf("-----------------------------------------------------------------------\n");
-				break;
-			}
-			default:{
-				printf("Invalid choice\n");
-				break;
-			}
-		}*/
+		printf("--------------------------------------------------------------------------------------------------------------------------------------------------------\n");
+		printf("Sentence Search (Please enter a number):");
+		scanf("%d",&choice17);
+		
+		printf("\n");
+		
 		if(choice17==1)
 		{
-			printf("-----------------------------------------------------------------------\n");
-			printf("Chinese\n");
-			printf("\n");
-			printf("1.山有木兮木有枝，心悦君兮君不知。--《越人歌》\n");
-			printf("2.衣带渐宽终不悔，为伊消得人憔悴. -- 柳永《蝶恋花·伫倚危楼风细细》\n");
-			printf("3.此情无计可消除，才下眉头，却上心头。-- 李清照《一剪梅·红藕香残玉簟秋》\n");
-			printf("4.秒速5厘米，那是樱花飘落的速度，那么怎样的速度，才能走完我与你之间的距离？-- 新海城《秒速五厘米》\n");
-			printf("5.比起晴空，我更需要阳菜。天气什么的，就这么疯狂下去也没关系，即使再也不天晴，也没关系。-- 新海诚《天气之子》\n");
-			printf("-----------------------------------------------------------------------\n");
+			printf("★ The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
+			printf("中文：山有木兮木有枝,心悦君兮君不知。-- '越人歌'\n");
+			printf("****************************************************************************************************************************************\n");
+			printf("它表達的核心是：暗戀一個人，卻不敢或無法讓對方知道的那份深情與惆悵。\n");
 		}
 		else if(choice17==2)
 		{
-			printf("-----------------------------------------------------------------------\n");
-			printf("English\n");
-			printf("\n");
-			printf("1.The mountains have trees, and the trees have branches; my heart is fond of you, but you don't know. -- 'Song of the Yue People'\n");
-			printf("2.Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
-			printf("3.There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
-			printf("4.5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
-			printf("5.More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
-			printf("-----------------------------------------------------------------------\n");	
+			printf("★ Even as my belt grows looser, I don't regret it; I've worn myself out for her. -- Liu Yong, 'Butterfly Loves Flowers: Leaning on the Tower, the Wind Gentle'\n");
+			printf("中文：衣帶漸寬終不悔，為伊消得人憔悴。-- 柳永'蝶戀花·佇倚危樓風細細'\n");
+			printf("****************************************************************************************************************************************\n");
+			printf("它表達的核心是：為了心中所愛（或所求），甘願承受煎熬、日漸消瘦，而且始終不後悔。\n");
 		}
-		else if(choice17==2006127)
+		else if(choice17==3)
 		{
-			printf("★ CYE,Merry christmas! ★ \n");
+			printf("★ There's no way to get rid of this feeling; it just leaves my brows but lingers in my heart. -- Li Qingzhao, 'A Spray of Plum Blossoms · Red Lotus Fragrance Fades, Jade Mat in Autumn'\n");
+			printf("中文：此情無計可消除，才下眉頭，卻上心頭。-- 李清照'一剪梅·紅藕香殘玉簟秋'\n");
+			printf("****************************************************************************************************************************************\n");
+			printf("它表達的核心是：一種怎麼都擺脫不掉的情緒，表面上剛壓下去，心裡卻又立刻湧上來。\n");
 		}
-		printf("Watch again?(Yes y and not n):");
+		else if(choice17==4)
+		{
+			printf("★ 5 centimeters per second, that's the speed at which cherry blossoms fall. So what speed would it take to cover the distance between you and me? -- Makoto Shinkai, '5 Centimeters per Second'\n");
+			printf("中文：每秒五公分，這就是櫻花飄落的速度。那麼，要用多快的速度才能跨越你我之間的距離呢？——新海诚'秒速五厘米'\n");
+			printf("****************************************************************************************************************************************\n");
+			printf("它表達的核心是：用櫻花緩慢飄落的自然速度，反襯人與人之間那道追不上、也跨不過的距離。\n");
+		}
+		else if(choice17==5)
+		{
+			printf("★ More than clear skies, I need Hina. The weather can go crazy all it wants, and it's fine if it never clears up again. -- Makoto Shinkai, 'Weathering With You'\n");
+			printf("中文：比起晴朗的天空，我更需要陽菜。天氣可以隨便變得多瘋狂都沒關係，就算再也不放晴也沒關係。——新海诚'天气之子'\n");
+			printf("****************************************************************************************************************************************\n");
+			printf("它表達的核心是：在「一個人的幸福」和「世界的正常運轉」之間，他毫不猶豫地選了前者，並且拒絕為此道歉。\n");
+		}
+		
+		printf("--------------------------------------------------------------------------------------------------------------------------------------------------------\n");
+		printf("Do you need to watch it again?(Yes or not):");
 		scanf(" %c",&cho);
-	}while(cho=='y'||cho=='Y');
+	}while(cho=='y'||cho=='Y'); 
+	if(cho=='n'||cho=='N')
+	{
+		printf("Hmm, it's okay, maybe I didn't do well this time. I'll do better next time. Thank you for watching my work. Good night! --- Signature: A little maid\n");
+	}
 	return;
 }
+
+

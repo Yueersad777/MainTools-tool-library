@@ -58,10 +58,7 @@ void tools14_BMI_Calculator(void);
 //BMI求值计算器
 void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
-/*
-void tools16_Outer_Circle_Inner_Square_Formula_And_Outer_Square_Inner_Circle(void);
-//外圓內方公式與外方內圓
-*/
+
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
 void tools18_A_Collection_Of_Quotes_About_Love(void);
