@@ -25,7 +25,7 @@
 #include <math.h>
 #include <Windows.h> 
 
-/*---------------------------------------MainTools多功能计算器开发模块集------------------------------------------------*/ 
+/*---------------------------------------MainTools1.5多功能计算器开发模块集------------------------------------------------*/ 
 /*MainTools是主要为类似与HW系列的多功能计算器程序的编写提供迷你代码模块，持续更新中......*/
 
 void tools1_Basic_Calculator(void);
@@ -58,12 +58,10 @@ void tools14_BMI_Calculator(void);
 //BMI求值计算器
 void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
-
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
 void tools18_A_Collection_Of_Quotes_About_Love(void);
 //关于爱情的名言集 
-
 
 #endif 
  

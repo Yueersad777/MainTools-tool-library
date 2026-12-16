@@ -3542,6 +3542,62 @@ void tools15_Calculations_Related_To_Line_Sebments(void)
 /*
 tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void)
 {
+	char choice14;
+	
+	printf("The relationship between a line and a circle,and between two lines\n");
+	printf("Enter 'a' for 'Between a line and a circle'\n");
+	printf("Enter 'b' for 'Between two lines'\n");
+	printf("\n");
+	printf("Function choice:");
+	scanf(" %c",&choice14);
+	printf("\n"); 
+	
+	switch(choice14){
+		case 'a':
+		case 'A':{
+			FILE* fp45;
+			double a,b,c,x,y;
+			double formula1,formula2,formula3;
+			double formula_1,formula_2;
+			
+			printf("The distance between a point and a straight line\n");
+			printf("new file:");
+			scanf("%s",file);
+			char fule[200];
+			sprintf(fule,"%s.txt",file);
+			printf("\n");
+			
+			printf("Number a:");
+			scanf("%lf",&a);
+			printf("Number b:");
+			scanf("%lf",&b);
+			printf("Number c:");
+			scanf("%lf",&c);
+			printf("\n");
+			printf("Point(x,y):");
+			scanf("%lf%lf",&x,&y);
+			printf("\n");
+			
+			formula1=pow(a,2)+pow(b,2);
+			formula2 = a * x + b * y + c;
+			/*
+			formula_1=fabs(formula2);
+			formula_2=sqrt(formula1);
+			//formula3=formula_1/formula_2;
+			
+			
+			if(formula1<0)
+			{
+				
+			}
+			
+			break;
+		}
+		default:{
+			printf("Invalid selection\n");
+			break;
+		}
+	}
 	
 	return;
 }
@@ -3739,6 +3795,66 @@ void tools18_A_Collection_Of_Quotes_About_Love(void)
 	if(cho=='n'||cho=='N')
 	{
 		printf("Hmm, it's okay, maybe I didn't do well this time. I'll do better next time. Thank you for watching my work. Good night! --- Signature: A little maid\n");
+		printf("\n");
+		Sleep(900);
+		printf("     O     \n");
+		Sleep(800);
+		printf("     *     \n");
+		Sleep(800);
+		printf("    ***    \n");
+		Sleep(800);
+		printf("  O*****O   \n");
+		Sleep(800);
+		printf("    ***    \n");
+		Sleep(800);
+		printf("   *****   \n");
+		Sleep(800);
+		printf(" O*******O \n");
+		Sleep(800);
+		printf("   *****   \n");
+		Sleep(800);
+		printf("  *******  \n");
+		Sleep(800);
+		printf("O*********O\n");
+		Sleep(800);
+		printf("    ***    \n");
+		Sleep(800);
+		printf("    ***    \n");
+		Sleep(800);
+		printf("   *****   \n");
+		Sleep(900);
+		printf("бя\t");
+		Sleep(800);
+		printf("M");
+		Sleep(800);
+		printf("e");
+		Sleep(800);
+		printf("r");
+		Sleep(800);
+		printf("r");
+		Sleep(800);
+		printf("y\t");
+		Sleep(800);
+		printf("C");
+		Sleep(800);
+		printf("h");
+		Sleep(800);
+		printf("r");
+		Sleep(800);
+		printf("i");
+		Sleep(800);
+		printf("s");
+		Sleep(800);
+		printf("t");
+		Sleep(800);
+		printf("m");
+		Sleep(800);
+		printf("a");
+		Sleep(800);
+		printf("s\t");
+		Sleep(800);
+		printf("бя");
+		printf("\n"); 
 	}
 	return;
 }
