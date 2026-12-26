@@ -60,8 +60,28 @@ void tools15_Calculations_Related_To_Line_Sebments(void);
 //与线段有关的数学计算（仅次于求中点以及线段长度）
 void tools17_Solving_Linear_Function_Formula(void);
 //求解線性函數公式
+
+/*------------------------------------ 其他 ------------------------------------*/
+
 void tools18_A_Collection_Of_Quotes_About_Love(void);
 //关于爱情的名言集 
+
+/*------------------------------------ 字体颜色设置 ------------------------------------*/
+
+void tools19_Color_Red(void);
+//字体颜色：红色
+void tools20_Color_Green(void);
+//字体颜色：绿色
+void tools21_Color_Yellow(void);
+//字体颜色：黄色 
+void tools22_Color_Blue(void); 
+//字体颜色：蓝色
+void tools23_Color_Pink(void);
+//字体颜色：粉色 
+void tools20_Color_Green(void);
+//字体颜色：绿色
+
+
 
 #endif 
  

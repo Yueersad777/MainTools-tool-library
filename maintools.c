@@ -3539,6 +3539,9 @@ void tools15_Calculations_Related_To_Line_Sebments(void)
 	}
 	return;
 }
+
+
+
 /*
 tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void)
 {
@@ -3555,43 +3558,7 @@ tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void)
 	switch(choice14){
 		case 'a':
 		case 'A':{
-			FILE* fp45;
-			double a,b,c,x,y;
-			double formula1,formula2,formula3;
-			double formula_1,formula_2;
 			
-			printf("The distance between a point and a straight line\n");
-			printf("new file:");
-			scanf("%s",file);
-			char fule[200];
-			sprintf(fule,"%s.txt",file);
-			printf("\n");
-			
-			printf("Number a:");
-			scanf("%lf",&a);
-			printf("Number b:");
-			scanf("%lf",&b);
-			printf("Number c:");
-			scanf("%lf",&c);
-			printf("\n");
-			printf("Point(x,y):");
-			scanf("%lf%lf",&x,&y);
-			printf("\n");
-			
-			formula1=pow(a,2)+pow(b,2);
-			formula2 = a * x + b * y + c;
-			/*
-			formula_1=fabs(formula2);
-			formula_2=sqrt(formula1);
-			//formula3=formula_1/formula_2;
-			
-			
-			if(formula1<0)
-			{
-				
-			}
-			
-			break;
 		}
 		default:{
 			printf("Invalid selection\n");
@@ -3602,6 +3569,7 @@ tools16_The_Relationship_Between_A_Line_And_A_Circle_And_Between_Two_Lines(void)
 	return;
 }
 */
+
 void tools17_Solving_Linear_Function_Formula(void)
 {
 	FILE* fp48;
@@ -3684,6 +3652,8 @@ void tools18_A_Collection_Of_Quotes_About_Love(void)
 {
 	char cho;
 	int choice17;
+	
+	
 	
 	printf("     ***   ");
 	Sleep(800);
@@ -3859,4 +3829,37 @@ void tools18_A_Collection_Of_Quotes_About_Love(void)
 	return;
 }
 
+/*
+---------------------×ÖÌåÑÕÉ«------------------------
 
+*/
+
+void tools19_Color_Red(void)    
+{ 
+	SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 12); 
+	return; 
+}
+
+void tools20_Color_Green(void)  
+{ 
+	SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 10); 
+	return;
+}
+
+void tools21_Color_Yellow(void) 
+{ 
+	SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 14); 
+	return;
+}
+
+void tools22_Color_Blue(void)   
+{ 
+	SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 9);  
+	return;
+}
+
+void tools23_Color_Pink(void)   
+{
+	SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), 13); 
+	return;
+}
